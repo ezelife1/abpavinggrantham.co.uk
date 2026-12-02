@@ -20,3 +20,12 @@ Client-requested additions (supplied by Kieran, 2 Dec 2026):
 Canonical, Open Graph, Twitter/X, schema and sitemap URLs use https://abpavinggrantham.co.uk/
 Robots is index,follow. Internal links stay relative.
 Social image: https://abpavinggrantham.co.uk/assets/ab-paving-grantham-social.jpg (1200 x 630)
+
+SEO pass (2 December 2026)
+--------------------------
+Pages are indexable. Titles, meta descriptions, H1s, service-page copy, FAQPage,
+Service, HomeAndConstructionBusiness and BreadcrumbList schema, breadcrumbs,
+sitemap lastmod, 404.html and image srcset medium sizes were added. Asset
+filenames were kept so existing image URLs stay stable. Off-site next steps
+(Search Console, GBP, citations) are in the GetMyWebsite deliverables folder,
+not in this repo.

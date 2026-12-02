@@ -518,3 +518,15 @@ body{background:#fcfbf8}
 .page-hero .hero-inner{padding-bottom:96px}
 @media(max-width:540px){.page-hero .hero-inner{padding-bottom:88px}}
 footer p{font-size:13px;line-height:1.55;max-width:46rem}
+
+/* SEO pass: breadcrumbs and longer service copy */
+.breadcrumbs{padding:16px max(24px,calc((100vw - 1260px)/2)) 0;font-size:13px;color:#5c564c}
+.breadcrumbs ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0;align-items:center}
+.breadcrumbs li{display:flex;align-items:center;gap:8px}
+.breadcrumbs li:not(:last-child)::after{content:"/";color:#9a9286}
+.breadcrumbs a{color:#6a5840;text-decoration:underline;text-underline-offset:2px}
+.breadcrumbs [aria-current="page"]{color:#151515;font-weight:700}
+.service-copy-block p,.service-copy-block li{line-height:1.65;max-width:65ch}
+.service-copy-block ul{margin:16px 0 22px;padding-left:1.2em}
+.explore-services{padding-top:20px}
+@media(max-width:540px){.breadcrumbs{padding-inline:18px}}
