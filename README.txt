@@ -29,3 +29,14 @@ sitemap lastmod, 404.html and image srcset medium sizes were added. Asset
 filenames were kept so existing image URLs stay stable. Off-site next steps
 (Search Console, GBP, citations) are in the GetMyWebsite deliverables folder,
 not in this repo.
+
+SEO follow-up (18 December 2026)
+--------------------------------
+The homepage business schema (HomeAndConstructionBusiness, same verified
+details) was added to every other public page, so each service page's
+provider reference resolves on the page itself. WebSite plus WebPage or
+ContactPage schema was added to projects, service areas, contact and
+privacy, and each Service now names its page (mainEntityOfPage). Service
+names on the service areas, projects and contact pages were linked to the
+matching service pages. Sitemap lastmod updated to 2026-12-18. Design,
+layout, photos and contact details unchanged.
